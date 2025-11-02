@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #f8f9fa;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            color: #343a40;
+        }
+        .container {
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            background-color: white;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            max-width: 90%;
+            width: 400px;
+        }
+        h1 {
+            font-size: 2.3rem;
+            margin-bottom: 20px;
+            color: #007bff;
+        }
+        p {
+            font-size: 1.2rem;
+            color: #6c757d;
+        }
+        .btn-custom {
+            margin-top: 20px;
+            padding: 12px 20px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            width: 48%;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+        }
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+        .btn-danger {
+            background-color: #dc3545;
+            border: none;
+        }
+        .btn-danger:hover {
+            background-color: #c82333;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        @media(max-width:768px) {
+            .container {
+                width: 100%;
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .btn-custom {
+                width: 100%;
+                margin-top: 10px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="/1.jpg" alt="cartoon" class="img-fluid">
+        <h1>Do you love me?</h1>
+        <p>I am all yours ❤️</p>
+        <button class="btn btn-primary btn-custom" onclick="redirectToYes()">Yes</button>
+        <button class="btn btn-danger btn-custom" onclick="redirectToNo()">No</button>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Fixed JavaScript -->
+    <script>
+        function redirectToYes() {
+            window.location.href = "index5.html"; // "Yes" page
+        }
+
+        function redirectToNo() {
+            window.location.href = "index2.html"; // "No" page
+        }
+    </script>
+</body>
+</html>
